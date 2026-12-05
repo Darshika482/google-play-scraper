@@ -15,7 +15,11 @@
 
 Each `.jsonl` line is one review with the exact text Google Play returned:
 `reviewId, userName, content, score, thumbsUpCount, reviewCreatedVersion, at,
-replyContent, repliedAt, appVersion, app, appId, lang`.
+replyContent, repliedAt, appVersion, app, appId, lang, contentOriginal`.
 
 Counts are written reviews only. The rating total on a Play Store listing
 is larger because it includes star ratings left without any text.
+
+Reviews written in a non-Latin script are machine-translated to English by
+`scripts/apply_translations.py`: `content` holds the English and
+`contentOriginal` the text exactly as posted.
