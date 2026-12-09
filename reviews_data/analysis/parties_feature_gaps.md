@@ -12,12 +12,12 @@ Compared against Vistaaro's Parties module as documented in `docs/modules/partie
 |---|---|---:|---:|---:|---|
 | 1 | Control over messages sent to a party: edit the wording, language and sender name; switch off per party or per entry | 188 | 102 | 7 | Want editable SMS/WhatsApp text (wording, language, owner name instead of phone number, notes, purchase details, business name sign-off, default channel, avoiding offensive 'yet to pay' line, avoiding long MMS). |
 | 2 | Collect payment from the party through a payment link / UPI / QR, with the entry marked paid automatically | 87 | 165 | 64 | Frequent complaints that customer payment via link or QR is deducted but not credited, settlement delays, fees, links not working; requests for card/wallet options; praised when it works. |
-| 3 | Close a party that still has a balance: settle, write off as bad debt, or discount on settlement | 131 | 31 | 1 | Very common complaint that customers cannot be deleted (or only when balance is zero, or deleted customers still show); requests for delete option, mistaken-entry delete, password-protected delete; re-adding a deleted customer's number fails. |
-| 4 | Automatic message to the party on every entry (SMS or WhatsApp) with the amount and new balance | 31 | 112 | 223 | Free automatic SMS to customer on each entry is highly praised; complaints that SMS are not delivered, link not clickable, sent twice, wrong wording (amt take), stops after update or SIM change. |
-| 5 | Customer sees their own account: self-view link / customer app, both sides see the same ledger | 108 | 34 | 23 | Want customer app/link to view own statement; links redirect to app download, show ads, old link removed |
-| 6 | Automatic / scheduled payment reminders (set once, sent on the due date or every few days) | 118 | 18 | 72 | Want auto reminders on set date, weekly, one-click to all, late-payer alerts, reorder/service reminders; scheduled SMS removed or not working; praise for reminder date. |
-| 7 | Party photo, documents and bill photos attached to a party or entry | 88 | 26 | 21 | Customer photo upload (fails for some), aadhaar/pan capture, bill picture, attachments visible to customer, receipt image forwarded, photo/attachment in pdf; some praise aadhaar option. |
-| 8 | Party-wise sales / purchase / profit and item history | 93 | 16 | 17 | Requests report by customer in the reports section, party-wise qty sold, top purchaser, per-customer credit/debit totals, bill-wise profit; some praise party-wise profit. |
+| 3 | Automatic message to the party on every entry (SMS or WhatsApp) with the amount and new balance | 31 | 112 | 223 | Free automatic SMS to customer on each entry is highly praised; complaints that SMS are not delivered, link not clickable, sent twice, wrong wording (amt take), stops after update or SIM change. |
+| 4 | Customer sees their own account: self-view link / customer app, both sides see the same ledger | 108 | 34 | 23 | Want customer app/link to view own statement; links redirect to app download, show ads, old link removed |
+| 5 | Automatic / scheduled payment reminders (set once, sent on the due date or every few days) | 118 | 18 | 72 | Want auto reminders on set date, weekly, one-click to all, late-payer alerts, reorder/service reminders; scheduled SMS removed or not working; praise for reminder date. |
+| 6 | Party photo, documents and bill photos attached to a party or entry | 88 | 26 | 21 | Customer photo upload (fails for some), aadhaar/pan capture, bill picture, attachments visible to customer, receipt image forwarded, photo/attachment in pdf; some praise aadhaar option. |
+| 7 | Party-wise sales / purchase / profit and item history | 93 | 16 | 17 | Requests report by customer in the reports section, party-wise qty sold, top purchaser, per-customer credit/debit totals, bill-wise profit; some praise party-wise profit. |
+| 8 | Close a party that still has a balance: settle, write off as bad debt, or discount on settlement | 68 | 24 | 1 | Cannot delete or close a customer while a balance remains; want to settle, write off bad debts, or give a discount at settlement. |
 | 9 | Interest on overdue balances | 87 | 1 | 3 | Wants automatic interest/penalty calculation on customer dues, interest rate per customer, interest ledger (bayaj book). |
 | 10 | Party groups / categories / tags (area, type of customer) | 80 | 3 | 4 | Group customers (by city, wholesale/retail, good vs bad credit history, group 1/2), see net balance per group, and categorise contacts. |
 | 11 | Import parties from phone contacts | 20 | 62 | 18 | Contacts missing/not syncing/all loaded on touch in add-customer list; praised contact integration |
@@ -58,35 +58,35 @@ Compared against Vistaaro's Parties module as documented in `docs/modules/partie
 - "Cheater App. They Brought the amazon payment option to promote their site and now they remove the Amazon pay option after gaining lots of customer. Fooling Customer 😒😒😒" — Khatabook, 1★
 - "Please keep a payment link with a message in this, so the customer can pay sitting at home. Customers can pay through their ATM, UPI or net banking." — Khatabook, 5★
 
-**3. Close a party that still has a balance: settle, write off as bad debt, or discount on settlement**
-
-- "please why cant the app differentiate between invoice and recipt payment...Even buyers bn issued invoice that makes part payment cant be issued receipt....why?." — Vyapar, 1★
-- "You should give an option to transfer from one customer to another customer. Some transactions are not possible without this.. so please update this, hurry up." — Khatabook, 3★
-
-**4. Automatic message to the party on every entry (SMS or WhatsApp) with the amount and new balance**
+**3. Automatic message to the party on every entry (SMS or WhatsApp) with the amount and new balance**
 
 - "Very good, but every transaction should automatically go to the customer's mobile as a message, so that they stay up to date with their transactions and accounts." — OkCredit, 5★
 - "Just a little upgrade needed Sms send to customers should be with the details of their purchase Still this app is awesome and i am using this app from more than 1 year" — OkCredit, 5★
 
-**5. Customer sees their own account: self-view link / customer app, both sides see the same ledger**
+**4. Customer sees their own account: self-view link / customer app, both sides see the same ledger**
 
 - "As this app only for shopkeepers and merchants . Please add this for a customer that i can manage my records for how much home grocery I shop from my shopkeepers." — Khatabook, 4★
 - "I am customer I have downloaded this app . I didnt find option to opt my app as customer . I made payment to shopkeeper but it's showing due on shopkeepers" — Khatabook, 1★
 
-**6. Automatic / scheduled payment reminders (set once, sent on the due date or every few days)**
+**5. Automatic / scheduled payment reminders (set once, sent on the due date or every few days)**
 
 - "This app is very good. But i suggest you to pls add a feature to send reminder to all the customers whose due are pending after a specific date (a week or month)" — OkCredit, 5★
 - "The biggest drawback of this app is that while it may set a reminder, it does not show that the customer's due date is over. To check this, one has to go to each folder." — Khatabook, 4★
 
-**7. Party photo, documents and bill photos attached to a party or entry**
+**6. Party photo, documents and bill photos attached to a party or entry**
 
 - "Photo images of another person in the contact list get mixed up. I have reinstalled the application several times. But the problem remains the same. Please fix it." — OkCredit, 1★
 - "There should also be an option to add a customer's photo. Sometimes we have to give udhaar to a customer with a new face too. It will help in remembering the face." — OkCredit, 5★
 
-**8. Party-wise sales / purchase / profit and item history**
+**7. Party-wise sales / purchase / profit and item history**
 
 - "Need one more option creat invoicing for the customer to whom I have to sell the goods...Also generate a report about the top purchaser of my company product..." — Vyapar, 5★
 - "You willget inactive customers and dead stocks on your fingertips, I can maintain my account digitally with the help of khatabook very easily and conveniently." — Khatabook, 5★
+
+**8. Close a party that still has a balance: settle, write off as bad debt, or discount on settlement**
+
+- "You should give an option to transfer from one customer to another customer. Some transactions are not possible without this.. so please update this, hurry up." — Khatabook, 3★
+- "A suggestion: please give an option to delete all of a customer's entries, so that when the account is cleared, the account can be started again with new entries." — Khatabook, 5★
 
 **9. Interest on overdue balances**
 
@@ -232,10 +232,10 @@ Compared against Vistaaro's Parties module as documented in `docs/modules/partie
 | Item / bill details shown on each ledger line and in the statement | 71 | 7 | 3 | Ledger lines show the bill reference, not the items. | Statement should show item names, serial no, full date with year, type of transaction, running balance, discount separately, columns layout, oldest-to-newest order, 20-25 entries per A4 page, customer name on mini statement, monthly statement and print receipt. |
 | Payment terms / due date per party | 52 | 4 | 28 | Stored per party but set from the organization default; no field on the form. | Want promised/due/collection date, multiple payment dates, alarm for promised date; praised setting reminder date |
 | Multiple / shipping addresses | 24 | 7 | 0 | Documented, but the form has one address. | Multiple ship-to addresses per party, party address and city shown on details/bill, city/mobile capture for cash sale customers. |
-| Plain wording and colours for "you gave / you got" (debit / credit) | 19 | 8 | 0 | Labels are configurable; ledger shows Dr / Cr. | Update changed supplier purchase/payment to you gave/you got, and reversed balance formula; supplier list and entries not showing. |
+| Plain wording and colours for "you gave / you got" (debit / credit) | 19 | 8 | 0 | Labels are configurable; ledger shows Dr / Cr. | Confused by 'you gave / you got' wording and colours, especially on the supplier side; want clear, consistent labels. |
 | GSTIN lookup that fills the party details, and validation | 21 | 5 | 0 | GSTIN is stored; no lookup or check. | Unsure how to add party GSTIN/TIN, need GST bill for unregistered party via Aadhaar, and multiple GSTINs per client with billing and shipping GSTIN. |
-| Several books / businesses and moving parties between them | 20 | 2 | 6 | Multi-company on Enterprise; no move between them. | Wants cash entries to select an existing khata so ledger updates together; double-entry style. |
-| Hide / archive settled or inactive parties; bulk delete | 7 | 1 | 0 | Archive exists, one at a time. | Lock purchaser parties with pin and hide client details (GST, phone) from salesmen to prevent leakage. |
+| Several books / businesses and moving parties between them | 20 | 2 | 6 | Multi-company on Enterprise; no move between them. | Want several books or businesses in one login and to move a party from one book to another. |
+| Hide / archive settled or inactive parties; bulk delete | 5 | 1 | 0 | Archive exists, one at a time. | Want settled or inactive parties hidden from the main list, and several parties removed at once. |
 
 ## 3. Already in Vistaaro (mentioned in reviews, no gap)
 
@@ -248,7 +248,8 @@ Compared against Vistaaro's Parties module as documented in `docs/modules/partie
 | Party-wise outstanding report | 72 | 20 | 84 | Outstanding Parties, ageing buckets. |
 | History of edits and deletions (who changed what) | 60 | 16 | 27 | Audit log. |
 | Manual payment reminder | 32 | 40 | 292 | WhatsApp Reminder Sender in Payments & Dues. |
-| PIN / password before deleting a party; staff access limits | 56 | 10 | 12 | Permissions (parties.party.delete) and roles. |
+| Bill-wise settlement of payments | 65 | 7 | 0 | payments.record against one or more bills. |
+| PIN / password before deleting a party; staff access limits | 58 | 10 | 12 | Permissions (parties.party.delete) and roles. |
 | Reminder via WhatsApp | 21 | 31 | 271 | WhatsApp Reminder Sender in Payments & Dues. |
 | Export ledger / reports to Excel | 43 | 5 | 1 | CSV export. |
 | Custom fields on a party (PAN, Aadhaar, code) | 46 | 2 | 1 | Custom fields. |
@@ -260,7 +261,6 @@ Compared against Vistaaro's Parties module as documented in `docs/modules/partie
 | Credit limit per party | 16 | 0 | 0 |  |
 | Advance / deposit from a party | 14 | 0 | 3 | Payments can be recorded as an advance. |
 | Change a party's phone number | 7 | 2 | 0 | parties.update. |
-| Bill-wise settlement of payments | 2 | 0 | 0 | payments.record against one or more bills. |
 
 ## 4. Mentioned, but not a Parties feature
 
